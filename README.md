@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi, I'm Nitesh Kumar 👋
 
-<!--
-**niteshsakshem/niteshsakshem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | ASP.NET | JavaScript | SQL Server
+🚀 Passionate about building scalable web applications & APIs
+📍 India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🔭 Currently working on Web Applications & Data-driven systems
+* 🌱 Learning Advanced .NET Core, Cloud (AWS & Azure)
+* 💡 Interested in System Design & Performance Optimization
+* ⚡ Love solving real-world problems with code
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+* C#, ASP.NET Core, Web Forms
+* JavaScript, jQuery
+* HTML, CSS, Bootstrap
+
+**Database**
+
+* SQL Server
+* MongoDB
+
+**Tools & Platforms**
+
+* Git & GitHub
+* Visual Studio
+* Postman
+
+---
+
+## 📊 GitHub Stats
+
+![Nitesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME\&theme=tokyonight)
+
+---
+
+## 🏆 Top Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)
+
+---
+
+## 📌 Featured Projects
+
+* 🔹 WhatsApp Data Reporting System
+* 🔹 Custom Data Table UI (No DataTables)
+* 🔹 Secure API with JWT & RSA Encryption
+* 🔹 Product Management System
+
+---
+
+## 🌐 Connect With Me
+
+* 💼 LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
+
+---
+
+## ⚡ Fun Fact
+
+I turn complex problems into simple solutions 🚀
